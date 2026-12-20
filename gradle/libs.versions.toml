@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 coreKtx = "1.20.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.16"
 hilt = "2.60.1"
 
