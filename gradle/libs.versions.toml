@@ -3,7 +3,7 @@ agp = "9.5.3"
 coreKtx = "1.20.0"
 kotlin = "2.5.0"
 ksp = "2.3.16"
-hilt = "2.60.1"
+hilt = "2.61"
 
 # default config
 targetSdk = "37"
